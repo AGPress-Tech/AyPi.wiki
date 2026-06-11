@@ -33,6 +33,7 @@ L'obiettivo di AyPi è fornire agli operatori un accesso rapido e uniforme alle 
 - Robot
 - Calcolatore CNC
 - Utilities
+- Schede Attrezzaggi
 
 ## Requisiti
 
