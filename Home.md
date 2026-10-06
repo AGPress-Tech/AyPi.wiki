@@ -257,19 +257,19 @@ L'applicazione comprende inoltre una sezione dedicata alla consultazione delle i
 
 ---
 
-# 9. Modalità grafica Blue Archive
+# 9. Modalità grafica alternativa
 
-Oltre all'interfaccia aziendale standard, AyPi dispone di una modalità grafica alternativa denominata **Blue Archive Custom**.
+Oltre all'interfaccia aziendale standard, AyPi dispone di una modalità grafica alternativa denominata **BA Custom**.
 Questa modalità utilizza un layout grafico differente per gran parte dell'applicazione e introduce elementi visivi e interattivi aggiuntivi.
 Tra questi è presente un **bot interattivo**, attualmente disponibile in due differenti stili grafici e dotato di animazioni personalizzate.
 L'architettura è stata pensata anche in previsione di una possibile futura evoluzione del bot verso funzionalità basate su intelligenza artificiale.
 
 ### Cambio modalità grafica
 La modalità grafica può essere modificata tramite il tasto **F4**.
-Per autorizzare il passaggio dall'interfaccia standard **AGPress** alla modalità **Blue Archive Custom** viene richiesta una password dedicata.
+Per autorizzare il passaggio dall'interfaccia standard **AGPress** alla modalità **BA Custom** viene richiesta una password dedicata.
 
 ### Menu animazioni
-Quando la modalità Blue Archive Custom è attiva, il tasto **F6** permette di visualizzare un menu dedicato alla gestione e alla selezione delle animazioni disponibili per i due bot presenti nell'applicazione.
+Quando la modalità BA Custom è attiva, il tasto **F6** permette di visualizzare un menu dedicato alla gestione e alla selezione delle animazioni disponibili per i due bot presenti nell'applicazione.
 
 ---
 
